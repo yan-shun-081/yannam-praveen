@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>YAN 1 – All-in-One Platform</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Meta -->
+  <meta name="description" content="YAN 1 is your all-in-one hub for content, tools, and modern web solutions." />
+
+  <!-- Favicon (replace with your logo path) -->
+  <link rel="icon" href="logo.png" type="image/png" />
+
+  <style>
+    :root{
+      --bg:#020617;
+      --card:#0f172a;
+      --border:#334155;
+      --text:#e5e7eb;
+      --muted:#94a3b8;
+      --accent:#38bdf8;
+    }
+
+    *{
+      box-sizing:border-box;
+      margin:0;
+      padding:0;
+    }
+
+    body{
+      min-height:100vh;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont;
+      background:linear-gradient(135deg, #020617, #020617, #0f172a);
+      color:var(--text);
+      display:flex;
+      flex-direction:column;
+    }
+
+    header{
+      padding:18px 24px;
+      border-bottom:1px solid var(--border);
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    header h1{
+      font-size:1.4rem;
+      color:var(--accent);
+    }
+
+    main{
+      flex:1;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:40px 20px;
+    }
+
+    .welcome-card{
+      max-width:720px;
+      width:100%;
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:20px;
+      padding:50px 30px;
+      text-align:center;
+      box-shadow:0 20px 40px rgba(0,0,0,.35);
+    }
+
+    .welcome-card h2{
+      font-size:2.6rem;
+      margin-bottom:14px;
+      color:var(--accent);
+    }
+
+    .welcome-card p{
+      font-size:1.15rem;
+      color:var(--muted);
+      line-height:1.6;
+      margin-bottom:30px;
+    }
+
+    .actions{
+      display:flex;
+      justify-content:center;
+      gap:16px;
+      flex-wrap:wrap;
+    }
+
+    .btn{
+      padding:12px 22px;
+      border-radius:12px;
+      border:1px solid var(--border);
+      background:#020617;
+      color:var(--text);
+      text-decoration:none;
+      font-size:0.95rem;
+      transition:.2s ease;
+    }
+
+    .btn.primary{
+      background:var(--accent);
+      color:#020617;
+      border-color:var(--accent);
+      font-weight:600;
+    }
+
+    .btn:hover{
+      transform:translateY(-2px);
+      opacity:.9;
+    }
+
+    footer{
+      text-align:center;
+      padding:14px;
+      font-size:.85rem;
+      color:var(--muted);
+      border-top:1px solid var(--border);
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>YAN 1</h1>
+    <span>All-in-One Platform</span>
+  </header>
+
+  <main>
+    <div class="welcome-card">
+      <h2>Welcome to YAN 1 🚀</h2>
+      <p>
+        Your all-in-one hub for content, free tools, and modern web solutions.
+        Explore, create, and build smarter — all in one place.
+      </p>
+
+      <div class="actions">
+        <a href="#" class="btn primary">Explore</a>
+        <a href="#" class="btn">Contact</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 YAN 1 · Built with passion for the web
+  </footer>
+
+</body>
+</html>
